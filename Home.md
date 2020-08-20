@@ -2,7 +2,7 @@
 
 ## Index:
 
-* ### BRIEFING
+* ### [BRIEFING:](https://github.com/Talpx1/Talps_Additions/wiki/Briefing)
 * ### REGULAR CRAFTINGS
 * ### GEN-LAB CRAFTINGS
 * ### FUNCTIONALITY EXPLAINED
