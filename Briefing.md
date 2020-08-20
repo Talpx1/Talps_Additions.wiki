@@ -19,3 +19,7 @@ _Note: for crafting and recipes, refer to the apposite section. For extended exp
 
 * **Shiny Shard**: New material obtained smelting _Shiny Shard Ore_. Can be grinded with a _Mortar and Pestle_ to obtain  _Shiny Shard Dust_ 
 ![Shiny Shard](https://lh3.googleusercontent.com/UcgpxxYtZ8SgN6EEMaB7Y6yAI-kwElawsH4sC0Tpcx2v3GIYnljgCwh35Z54mnlOtysDAxn7eAcnLCQ7-zhc=w998-h636)
+
+* **Shiny Shard Dust**: Obtained grinding a _Shiny Shard_ with a _Mortar and Pestle_. Used to brew _Potions of Luck_
+![Shiny Shard](https://lh6.googleusercontent.com/YjQACrgg0wtkxw_PxgjExBT6gV0RmwBKvuO01e6MzRh80PmzQB87cOr39YT-d9A29wnrqZIRHLBOcdPN7PxV=w998-h636)
+
