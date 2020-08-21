@@ -23,6 +23,7 @@ _Note: for crafting and recipes, refer to the apposite section. For extended exp
 ![Shiny Shard](https://i.ibb.co/T4MGyPm/2020-08-20-20-30-22.png)
 
 * **Shiny Shard Dust**: obtained grinding a _Shiny Shard_ with a _Mortar and Pestle_. Used to brew _Potions of Luck_
+
 ![Shiny Shard](https://i.ibb.co/mtzmNWf/2020-08-20-20-30-42.png)
 
 * **Mole Hide**: dropped by moles, is used to craft normal leather
@@ -30,13 +31,15 @@ _Note: for crafting and recipes, refer to the apposite section. For extended exp
 ![Mole Hide](https://i.ibb.co/RgPPSyd/2020-08-20-20-30-58.png)
 
 * **Heap of Dirt**: generates in grassy areas in small groups or by itself, can not be harvasted. Pour water on it to make the mole inside exit
+
 ![Heap of Dirt](https://i.ibb.co/z2jY6GD/2020-08-20-20-32-51.png)
 
 * **Floreal Vines**: identical to regular vines, but with flower on top. Their color change in base of the biome they are placed in. Those vines generates in jungle, swamp and floreal forest biomes and crafted in _Gen-Lab_
 
 ![Floreal Vines](https://i.ibb.co/xjFFrkH/2020-08-20-20-35-18.png)
 
-* **Gen-Lab**: tile entity used to create _Resource Animals_ and some other item of the mod. It needs power and it's maximum capacity is of 50k RF. it changes its apect depending if it's processing or not. Check out the _Gen-Lab Crafting_ section for info on the recipes.
+* **Gen-Lab**: tile entity used to create _Resource Animals_ and some other item of the mod. It needs power and it's maximum capacity is of 50k RF. it changes its apect depending if it's processing or not. Check out the _Gen-Lab Crafting_ section for info on the recipes
+
 ![Gen-Lab](https://i.ibb.co/hcL7cGq/genlab.png)
 
 * **Floreal Decoration**: decorative block that behaves like vine but can't be climbed
@@ -144,6 +147,7 @@ Chicken Gene:
 ![Resouce Sheeps](https://i.ibb.co/WpMzPkZ/2020-08-19-13-02-15.png)
 
 * **Resouce Chickens**: their spawn-egg can be crafted in _Gen-Lab_. Instead of lay eggs they drop the material "thay are made of"
+
 ![Resouce Chickens](https://i.ibb.co/wy4QYBC/2020-08-19-13-04-11.png)
 
 * **Moles**: they can be found hiding in _Heap of Dirt_ or in caves/dark spots. They drop _Mole Hide_ and _Mole's Nose_ and can be breed with _Earth Worms_
