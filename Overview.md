@@ -9,10 +9,11 @@ With that said, I'll explain you the basics of the mod, briefly talking about ev
 _Note: for crafting and recipes, refer to the apposite section. For extended explanation on some functionality visit the Functionality Explained section_. ([Regular Craftings](https://github.com/Talpx1/Talps_Additions/wiki/Regular-Craftings), [Gen-Lab Craftings](https://github.com/Talpx1/Talps_Additions/wiki/Gen-Lab-Craftings), [Functionality Explained](https://github.com/Talpx1/Talps_Additions/wiki/Functionality-Explained))
 
 * **Mole's Nose**: dropped by moles, is used to craft _Smell Potions_ in the Brewing Stand
-![Mole's Nose](https://lh4.googleusercontent.com/G-JdiSEux2caqm__fZm2CkLxq2gFuQXCWzXsMjt05JCafcCUtiZ4K5RCpCtMO5LagYsZKpRY04_jBGXgT_uw=w1366-h636)
+![Mole's Nose](https://i.ibb.co/6D9pwmh/moles-nose.png)
 
 * **Shiny Shard Ore**: new rare ore (as rare as emerald). It spawns in small vein or just alone in every biome between y 4 and 32. It drops itself and have to be smelted to obtain _Shiny Shards_
-![Shiny Shard Ore](https://lh3.googleusercontent.com/WGGTj6XEl9uCrzTyfvhPqBleLcZTOonhC7esC-PRVr1yQT6FN3dv0SHKEe1VYSoEG9KWwy0_riLTLGhURqt1=w1366-h636)
+
+![Shiny Shard Ore](https://i.ibb.co/kSkJzHk/shiny-shard-ore.png)
 
 * **Shiny Shard Block**: decorative block made using _Shiny Shards_ 
 ![Shiny Shard Block](https://lh4.googleusercontent.com/CoXysQI-Ae_LMF-ZtpCAkqZFcxl4XqXeTWP1ZqIaDzfrHJj1iOxE9swcMYICnUA50nTZCLpu41EP7FsFG1xT=w1366-h636)
