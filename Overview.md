@@ -114,14 +114,14 @@ Chicken Gene:
 ![Chicken Gene](https://lh6.googleusercontent.com/fLe2LS3tfvdNZpieDbeMIRayGxOPxI4eac4Fy0bok2KR1yPfDXwKDOJOmVe0xLjaGM9SWQs5k-wIy8sQzxnl=w998-h636)
 
 * **Mortar and Pestle**: used in a crafting grid to grind _Shiny Shards_ into _Shiny Dust_. It's max durability is of 64 but can accept Unbreaking and Mending
-![Mortar and Pestle](https://lh5.googleusercontent.com/a5H-NJ4vTatz4OJG0QBDHNzRnr_TPQS2x8zfnf_1hDW-Jgh6MEYwAGlNo5bc6gJTYbnSlntgXP78h3TNpPu2=w1366-h636)
+![Mortar and Pestle](https://lh3.googleusercontent.com/_ykBPPWcxvhZNYZDgKKObM0nfsovVMunE_m61Ew7KTizZP-bpYAutNkE-6vcuwEPbu_kZzpfDa66nJtbqKZZ=w998-h636)
 
 * **Shiny Pebble**: those tiny rocks can be found in caves in small groups. When broken they drop a random item left by a miner. They can't be harvasted or crafted.
 ![Shiny Pebble](https://lh6.googleusercontent.com/838Dc_qX7Siykm3sa1NUD8ve4bdG8Crb1-b8KKvZV1f_B2UmQVCK_gn0bHtbacStii9mZRrYzt-inDcSfA5G=w998-h636)
 
 * **Gene Collector**: used to extract a gene form Sheeps, Bushes, Vines and Chikens. To use it just left click the target, the action won't hurt the mob or destroy blocks.
 
-![Gene Collector](https://lh4.googleusercontent.com/bmNpRz2LLLnUz2VxMBaW5icyeZyObtz2K4hxyNUrAbstF8_66CsV13ST4vyr3J_WiU4yE17EgWMY_oV8y8GH=w998-h636)
+![Gene Collector](https://lh6.googleusercontent.com/k2aH0-FtYEW6cdhLut3UjFdFqDvxdeqWGqRNQm6SkLFW6lS6k8fjRM8ovCC_yETmH56cpRaRqRaKQMF97mQD=w998-h636)
 
 * **Blue Berry Bush**: similar to Sweet berry bush but won't hurt you. It drops _Blue Berries_ that if planted grow a new bush. They spawn in grassy biomes and near rivers.
 
@@ -131,6 +131,7 @@ Chicken Gene:
 ![Cooked Earth Worm](https://lh3.googleusercontent.com/zX2tBNAsifCR2goAT5YpCzPuYJfXLBiPUAzR4V3a2fM_0fPK74yM8on_aQOHDz1jjJuSapuGUE_SXAwNTsEn=w998-h636)
 
 * **Earth Worm**: obtained when hoeing grass/dirt/podzol. It has 1 chance out of 3 to be dropped and if eaten raw it will give a strong but short nausea effect. Can be used to breed _Moles_
+
 ![Earth Worm](https://lh6.googleusercontent.com/K64xInhgkMFnhhgXqpXlAnMi-tWLOFgTn6jRoF8_cNpEnc85YMo6cV6ZTWkDYDDugYLB2Wz-dSu59O37ax54=w998-h636)
 
 
