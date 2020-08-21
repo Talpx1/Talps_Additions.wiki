@@ -6,7 +6,7 @@ The mod also aims to add some little details, just to make your sorroundings mor
 
 With that said, I'll explain you the basics of the mod, briefly talking about every feature, just to give you a general overview, so you can start your journey yourself:
 
-_Note: for crafting and recipes, refer to the apposite section. For extended explanation on some functionality visit the Functionality Explained section_
+_Note: for crafting and recipes, refer to the apposite section. For extended explanation on some functionality visit the Functionality Explained section_. ([Regular Craftings](https://github.com/Talpx1/Talps_Additions/wiki/Regular-Craftings), [Gen-Lab Craftings](https://github.com/Talpx1/Talps_Additions/wiki/Gen-Lab-Craftings), [Functionality Explained](https://github.com/Talpx1/Talps_Additions/wiki/Functionality-Explained))
 
 * **Mole's Nose**: dropped by moles, is used to craft _Smell Potions_ in the Brewing Stand
 ![Mole's Nose](https://lh4.googleusercontent.com/G-JdiSEux2caqm__fZm2CkLxq2gFuQXCWzXsMjt05JCafcCUtiZ4K5RCpCtMO5LagYsZKpRY04_jBGXgT_uw=w1366-h636)
