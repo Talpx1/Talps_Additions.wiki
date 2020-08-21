@@ -134,4 +134,13 @@ Chicken Gene:
 
 ![Earth Worm](https://lh6.googleusercontent.com/K64xInhgkMFnhhgXqpXlAnMi-tWLOFgTn6jRoF8_cNpEnc85YMo6cV6ZTWkDYDDugYLB2Wz-dSu59O37ax54=w998-h636)
 
+* **Resouce Sheeps**: their spawn-egg can be crafted in _Gen-Lab_. When sheared they drop the material "thay are made of"
+![Resouce Sheeps](https://lh4.googleusercontent.com/L7PRZr9_B5Di9liJ3TVL3FsWlAVQ50pb2br7pjr51tWKj29IW9rIDmaYgMwHWrdV4K2tVPtyQfhvtgs7aW90=w998-h636)
+
+* **Resouce Chickens**: their spawn-egg can be crafted in _Gen-Lab_. Instead of lay eggs they drop the material "thay are made of"
+![Resouce Chickens](https://lh6.googleusercontent.com/g_scwtTmKItAh-6FTGP38VEegE6WSRjbutHqZYRGQoh15sShimZOmueQgAEri0SoAqNxiV5hPKoK8nz6pKkl=w998-h636)
+
+* **Moles**: they can be found hiding in _Heap of Dirt_ or in caves/dark spots. They drop _Mole Hide_ and _Mole's Nose_ and can be breed with _Earth Worms_
+
+![Moles](https://lh6.googleusercontent.com/7jZSIVUKFEqcdKs44GbknwA5Fc76fPBKFFzFpUuopJz16-jIGls6OITW5xYKI54AktsbG5uZ5w60cHBHw3rk=w998-h636)
 
