@@ -3,7 +3,7 @@
 ## Index:
 
 * ### [OVERVIEW:](https://github.com/Talpx1/Talps_Additions/wiki/Overview)
-* ### REGULAR CRAFTINGS
+* ### [REGULAR CRAFTINGS](https://github.com/Talpx1/Talps_Additions/wiki/Regular-Craftings)
 * ### GEN-LAB CRAFTINGS
 * ### FUNCTIONALITY EXPLAINED
 * ### [IUSSE TRACKER](https://github.com/Talpx1/Talps_Additions/issues)
