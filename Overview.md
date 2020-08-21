@@ -44,10 +44,10 @@ _Note: for crafting and recipes, refer to the apposite section. For extended exp
 ![Floreal Decoration](https://lh6.googleusercontent.com/JFX6sHISUW6mST0ISiJuIDEuVTFtxhXfxuPBDhJBKOR_wt8jYsPXnZbU09_kWdQ5UvaafWn-2MJFt9hX6ce2=w998-h636)
 
 * **Petal**: dropped by _Hydrangea Bushes_, it's used in _Gen-Lab_ craftings.
-![Petal](https://lh4.googleusercontent.com/jxvaSLL9cCTg564UGSInBRWUj6vfopUjK3GB5Q3KOhnLxTM6QLGvgrabLuh05uagJ0H-VPz-hiBjBaLPLai3=w998-h636)
+![Petal](https://lh3.googleusercontent.com/KhE1xokAD8XmgbzhLKIqoJ5tl6RUo3CuLXRw0pIeIGf5uswL9WGxX3rNqw3apzJL4jggHYXEZOpKdYQKXAvV=w998-h636)
 
 * **Bush Leaf**: dropped by _Hydrangea Bushes_ and regular _Bushes_, it's used in _Gen-Lab_ craftings.
-![Bush Leaf](https://lh5.googleusercontent.com/dshoy7NzWQCPi6RLP3FLf-cQpoNhsTkzxvX7z_--6Ez7ex1KUwggH7bYG1jgbE1sgoeoq17kqgY2TCIHVtNj=w998-h636)
+![Bush Leaf](https://lh3.googleusercontent.com/lI51bnx1ehJcR75ehZ5p9fkJru7AtVmrNmSmHfsMTsP0KMhDL_L_BuWnVMz1m-QaUy9jzOcb1ChQYEDbo7bd=w998-h636)
 
 * **Bush**: regualr bush that won't hurt you. It drops _Bush Leaf_ and generates in every grassy biome
 ![Bush](https://lh6.googleusercontent.com/U0qiqR-fPGQN_a4SFX1BxX2w0Gv2qYp7KJvN_f70RGhxRiy5NPpbbEsTZIz0mSogdENO6yMHtoqZV84qa60d=w998-h636)
@@ -89,35 +89,35 @@ Close-up:
 
 Animal Gene Modifier:
 
-![Animal Gene Modifier](https://lh6.googleusercontent.com/2fnl7Gvm5PCNpCQ14nn6NAt5ue82R1MTCvADrik0PQ9qhllEhrV9cLY_jA6scJSPuYJHWDmg3WOFomob1NyY=w998-h636)
+![Animal Gene Modifier](https://lh5.googleusercontent.com/9SlKSTfBkKrKuc_yLdSneyYu8knEyFzdr8vmAxmHQX3QtpBujRUKGbSN7WUw2If1DpaS1WXZ1UsIthxC490C=w998-h636)
 
 Vegetal Gene Modifier:
 
-![Vegetal Gene Modifier](https://lh3.googleusercontent.com/WGKgInF22CoCq13QJUzrJhOXJL0ET5GoaNh-hqjxOguM6L30UZt_yrDx0m2PHs88nTxf3vAVD3vHkhr1viqF=w998-h636)
+![Vegetal Gene Modifier](https://lh3.googleusercontent.com/10UChea-OwSuvsUL5dDDmhRYkTW3rnHUoVsvgNlu0U4NEnkuXowBfJbgvWCKAQy9dm3108r4kKJ9uv1mwFYS=w998-h636)
 
 * **Genes**: used in _Gen-Lab_ craftings, they can be obtained using a _Gene-Collector_
 
 Bush Gene:
 
-![Bush Gene](https://lh5.googleusercontent.com/HKLafF0PkLmgU6_B8EVt33oqzYlnnaZM8KzzvyqCQeBYnvlN4DDwplpZw87a5MpKkFWgAh49aR0RN_d5TdMo=w998-h636)
+![Bush Gene](https://lh6.googleusercontent.com/1Bodk_NlDWDk2PmWnQMFVrlldtP9c9mztbEGfhAzcPxEjj-sxpUhQmWfeK2bDHnOQlbJ7MgXTnBUCak1Ioe_=w998-h636)
 
 Vine Gene:
 
-![Vine Gene](https://lh4.googleusercontent.com/kwm95jHUOJ3OySDCvyD4y_SpRv2-BhwcoxEEyFItSAYv7QhDQ59g4LWCEoAo_bBoMWo7V4Ba1IbZpLz1vdQ3=w998-h636)
+![Vine Gene](https://lh6.googleusercontent.com/aJ_1dGAAP8X4TJr63PBZm-aanuRQkqO18b6T_bb6lDpVVTLSX8bs5sB6SsF-gzSTHOPOCs2d1tppgbjqC84E=w998-h636)
 
 Sheep Gene:
 
-![Sheep Gene](https://lh3.googleusercontent.com/w99oUG_qwPVWz2iB3-0NPzn-MPDCVy1k7ObevIXEd4gYbSw526ya_kilL3CqPPhg4cNKzuVV5F8LdCIFJM-M=w998-h636)
+![Sheep Gene](https://lh5.googleusercontent.com/oz-nEocIov-NJru6MUEkK6ZJLkyYaoR4YHKNsKQ6dGUNCC1d-fDiF6nQ5Ri_aUPMWasalNZ3DYDG0cfHDSBG=w998-h636)
 
 Chicken Gene:
 
-![Chicken Gene](https://lh6.googleusercontent.com/MJRSgFtiqR3Mgq7zIzQE7J3pskj1kFz3Lt3aP2CgEfkF0F1S7KOW_OCWsNNWE2-FLLkbAtrG1VIH-6oM5CLT=w998-h636)
+![Chicken Gene](https://lh6.googleusercontent.com/fLe2LS3tfvdNZpieDbeMIRayGxOPxI4eac4Fy0bok2KR1yPfDXwKDOJOmVe0xLjaGM9SWQs5k-wIy8sQzxnl=w998-h636)
 
 * **Mortar and Pestle**: used in a crafting grid to grind _Shiny Shards_ into _Shiny Dust_. It's max durability is of 64 but can accept Unbreaking and Mending
 ![Mortar and Pestle](https://lh5.googleusercontent.com/a5H-NJ4vTatz4OJG0QBDHNzRnr_TPQS2x8zfnf_1hDW-Jgh6MEYwAGlNo5bc6gJTYbnSlntgXP78h3TNpPu2=w1366-h636)
 
 * **Shiny Pebble**: those tiny rocks can be found in caves in small groups. When broken they drop a random item left by a miner. They can't be harvasted or crafted.
-![Shiny Pebble](https://lh5.googleusercontent.com/_eaj936TUbrqqzuMV3Uw0uBTNvEaQQAC1rMIa0f0DKaFjUJZ5mkS3s7-lH8hn0qbNC2gvuRgoYDvXaGmcIoi=w998-h636)
+![Shiny Pebble](https://lh6.googleusercontent.com/838Dc_qX7Siykm3sa1NUD8ve4bdG8Crb1-b8KKvZV1f_B2UmQVCK_gn0bHtbacStii9mZRrYzt-inDcSfA5G=w998-h636)
 
 * **Gene Collector**: used to extract a gene form Sheeps, Bushes, Vines and Chikens. To use it just left click the target, the action won't hurt the mob or destroy blocks.
 
