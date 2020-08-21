@@ -20,6 +20,7 @@ _Note: for crafting and recipes, refer to the apposite section. For extended exp
 ![Shiny Shard Block](https://i.ibb.co/k4g1vtj/2020-08-20-18-13-52.png)
 
 * **Shiny Shard**: new material obtained smelting _Shiny Shard Ore_. Can be grinded with a _Mortar and Pestle_ to obtain  _Shiny Shard Dust_ 
+
 ![Shiny Shard](https://i.ibb.co/T4MGyPm/2020-08-20-20-30-22.png)
 
 * **Shiny Shard Dust**: obtained grinding a _Shiny Shard_ with a _Mortar and Pestle_. Used to brew _Potions of Luck_
