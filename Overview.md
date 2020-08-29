@@ -1,14 +1,14 @@
 # OVERVIEW:
 
-Talp's Additions is a mod about expanding vanilla and give the game a new feel!
+Talp's Additions is a mod about expanding vanilla and give the game a brand new feel!
 The plan is to give you the opportunity to expand your gameplay in every direction, from building and decoring, all the way to farming resources.
-The mod also aims to add some little details, just to make your sorroundings more intresting and colorful: you'll find new flowers, new mobs and a lot of other small additions that help the gameplay to feel a lot more alive.
+The mod also aims to add some little details, just to make your sorroundings more interesting and colorful: you'll find new flowers, new mobs and a lot of other small additions that help the gameplay to feel a lot more alive.
 
 With that said, I'll explain you the basics of the mod, briefly talking about every feature, just to give you a general overview, so you can start your journey yourself:
 
 _Note: for crafting and recipes, refer to the apposite section. For extended explanation on some functionality visit the Functionality Explained section_. ([Regular Craftings](https://github.com/Talpx1/Talps_Additions/wiki/Regular-Craftings), [Gen-Lab Craftings](https://github.com/Talpx1/Talps_Additions/wiki/Gen-Lab-Craftings), [Functionality Explained](https://github.com/Talpx1/Talps_Additions/wiki/Functionality-Explained))
 
-* **Mole's Nose**: dropped by moles, is used to craft _Smell Potions_ in the Brewing Stand
+* **Mole's Nose**: dropped by moles, is used to craft _Mysterious Sensory Organ_
 ![Mole's Nose](https://i.ibb.co/6D9pwmh/moles-nose.png)
 
 * **Shiny Shard Ore**: new rare ore (as rare as emerald). It spawns in small vein or just alone in every biome between y 4 and 32. It drops itself and have to be smelted to obtain _Shiny Shards_
