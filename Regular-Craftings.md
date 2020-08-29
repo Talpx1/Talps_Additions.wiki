@@ -110,6 +110,18 @@ Red:
 
 ![Shiny Shard](https://i.ibb.co/wWRGPgG/2020-08-21-14-47-38.png)
 
+* Vegetal Gene Modifier (shapeless):
+
+![Vegetal Gene Modifier](https://i.ibb.co/wrZcCj4/2020-08-29-13-34-50.png)
+
+* Animal Gene Modifier (shapeless):
+
+![Animal Gene Modifier](https://i.ibb.co/HPc6W9z/2020-08-29-13-35-38.png)
+
+* Mysterious Sensory Organ (shapeless):
+
+![Mysterious Sensory Organ](https://i.ibb.co/zRHKNtj/2020-08-29-13-35-48.png)
+
 
 
 
