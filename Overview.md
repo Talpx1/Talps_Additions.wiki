@@ -9,6 +9,7 @@ With that said, I'll explain you the basics of the mod, briefly talking about ev
 _Note: for crafting and recipes, refer to the apposite section. For extended explanation on some functionality visit the Functionality Explained section_. ([Regular Craftings](https://github.com/Talpx1/Talps_Additions/wiki/Regular-Craftings), [Gen-Lab Craftings](https://github.com/Talpx1/Talps_Additions/wiki/Gen-Lab-Craftings), [Functionality Explained](https://github.com/Talpx1/Talps_Additions/wiki/Functionality-Explained))
 
 * **Mole's Nose**: dropped by moles, is used to craft _Mysterious Sensory Organ_
+
 ![Mole's Nose](https://i.ibb.co/6D9pwmh/moles-nose.png)
 
 * **Shiny Shard Ore**: new rare ore (as rare as emerald). It spawns in small vein or just alone in every biome between y 4 and 32. It drops itself and have to be smelted to obtain _Shiny Shards_
@@ -97,11 +98,11 @@ Close-up:
 
 Animal Gene Modifier:
 
-![Animal Gene Modifier](https://i.ibb.co/zHKqxs5/2020-08-20-21-22-38.png)
+![Animal Gene Modifier](https://i.ibb.co/g6sBD0G/2020-08-29-12-34-19.png)
 
 Vegetal Gene Modifier:
 
-![Vegetal Gene Modifier](https://i.ibb.co/HdMhVq6/2020-08-20-21-22-12.png)
+![Vegetal Gene Modifier](https://i.ibb.co/QXfsys1/2020-08-29-12-34-08.png)
 
 * **Genes**: used in _Gen-Lab_ craftings, they can be obtained using a _Gene-Collector_
 
@@ -127,7 +128,7 @@ Chicken Gene:
 
 * **Shiny Pebble**: those tiny rocks can be found in caves in small groups. When broken they drop a random item left by a miner. They can't be harvasted or crafted.
 
-![Shiny Pebble](https://i.ibb.co/ypwjSJt/2020-08-20-21-25-52.png)
+![Shiny Pebble](https://i.ibb.co/8Kyfp6S/2020-08-29-12-39-28.png)
 
 * **Gene Collector**: used to extract a gene form Sheeps, Bushes, Vines and Chikens. To use it just left click the target, the action won't hurt the mob or destroy blocks.
 
@@ -155,3 +156,34 @@ Chicken Gene:
 
 ![Moles](https://i.ibb.co/BTTvdJS/2020-08-19-12-38-20.png)
 
+* **Cauldron Filled with acid**: obtained via right clicking a cauldron when holding a _Bottle of Acid_, while sneaking. Try to have a bath in one of those might not be a great idea. It's used to obtain _DNA Helix_
+
+![Cauldron with Acid](https://i.ibb.co/xF57V8N/2020-08-29-12-33-36.png)
+
+* **Acid**: right clicking a cauldron while sneaking when holding one of those to obtain a _Cauldron with Acid._ Don't taste really good, you don't want to drink it. To craft _Acid_ just sneak on top of a cauldron while you have redstone, fergmented spider eyes and potion of poison in your inventory
+
+![acid](https://i.ibb.co/1XX6PqM/2020-08-29-12-33-58.png)
+
+* **Vegetal DNA Helix**: obtained via trowhing vines, grass or leaves in a _Cauldron Filled with Acid._ Can be used to craft _Vegetal Gene Modifier_
+
+![vegetal dna helix](https://i.ibb.co/HdMhVq6/2020-08-20-21-22-12.png)
+
+* **Animal DNA Helix**: obtained via trowhing meat (mutton, chicken, beef) in a _Cauldron Filled with Acid._ Can be used to craft _Animal Gene Modifier_
+
+![animaldna helix](https://i.ibb.co/zHKqxs5/2020-08-20-21-22-38.png)
+
+* **Potion of Senses**: brew with _Mysterious Sensory Organ_ and Awkward Potion. It's used to find _Shiny Shard Ore_ in a brand new way
+
+![Senses](https://i.ibb.co/ChsyH2G/2020-08-29-12-35-58.png)
+
+* **Potion of Luck**: you can now , finally, brew _Potions of Luck_ with _Shiny Shard Dust_ and Awkward Potion. This version of the potion in quite powerful
+
+![luck](https://i.ibb.co/RQqdZYk/2020-08-29-12-36-49.png)
+
+* **Mysterious Sensory Organ**: crafted with _Bat's Eardrum_, _Mole's Nose_ and Redstone. It can be used to brew _Potion of Senses_
+
+![sensory organ](https://i.ibb.co/f2pK7Cd/2020-08-29-12-32-06.png)
+
+* **Bat's Eardrum**: finally even bats are useul! They now have 1 chance out of 6 to drop this new item used in potion brewing.
+
+![bats eardrum](https://i.ibb.co/0nGCcc5/2020-08-29-12-32-28.png)
