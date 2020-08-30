@@ -12,7 +12,7 @@ _Note: for crafting and recipes, refer to the apposite section. For extended exp
 
 ![Mole's Nose](https://i.ibb.co/6D9pwmh/moles-nose.png)
 
-* **Shiny Shard Ore**: new rare ore (as rare as emerald). It spawns in small vein or just alone in every biome between y 4 and 32. It drops itself and have to be smelted to obtain _Shiny Shards_
+* **Shiny Shard Ore**: new rare ore (as rare as emerald). It spawns in small veins or just alone in every biome, between y:4 and y:32. It drops itself and have to be smelted to obtain _Shiny Shards_
 
 ![Shiny Shard Ore](https://i.ibb.co/kSkJzHk/shiny-shard-ore.png)
 
@@ -28,23 +28,23 @@ _Note: for crafting and recipes, refer to the apposite section. For extended exp
 
 ![Shiny Shard](https://i.ibb.co/mtzmNWf/2020-08-20-20-30-42.png)
 
-* **Mole Hide**: dropped by moles, is used to craft normal leather
+* **Mole Hide**: dropped by moles, it is used to craft normal leather
 
 ![Mole Hide](https://i.ibb.co/RgPPSyd/2020-08-20-20-30-58.png)
 
-* **Heap of Dirt**: generates in grassy areas in small groups or by itself, can not be harvasted. Pour water on it to make the mole inside exit
+* **Heap of Dirt**: generates in grassy areas, in small groups or by itself and can not be harvasted. Pour water on it to make the mole inside exit
 
 ![Heap of Dirt](https://i.ibb.co/z2jY6GD/2020-08-20-20-32-51.png)
 
-* **Floreal Vines**: identical to regular vines, but with flower on top. Their color change in base of the biome they are placed in. Those vines generates in jungle, swamp and floreal forest biomes and crafted in _Gen-Lab_
+* **Floreal Vines**: identical to regular vines, but with flower on top. Their color changes in base of the biome thay're placed in. Those vines generates in jungle, swamp and floreal forest biomes. They are crafted in _Gen-Lab_
 
 ![Floreal Vines](https://i.ibb.co/xjFFrkH/2020-08-20-20-35-18.png)
 
-* **Gen-Lab**: tile entity used to create _Resource Animals_ and some other item of the mod. It needs power and it's maximum capacity is of 50k RF. it changes its apect depending if it's processing or not. Check out the _Gen-Lab Crafting_ section for info on the recipes
+* **Gen-Lab**: tile entity used to create _Resource Animals_ and some other items of the mod. It needs power, using 50 RF/t when powered and having a maximum capacity of 50k RF. it changes its aspect depending if it's processing or not. Check out the _Gen-Lab Crafting_ section for info on the recipes
 
 ![Gen-Lab](https://i.ibb.co/hcL7cGq/genlab.png)
 
-* **Floreal Decoration**: decorative block that behaves like vine but can't be climbed
+* **Floreal Decoration**: decorative block that behaves like vines but can't be climbed
 ![Floreal Decoration](https://i.ibb.co/87sPTzT/2020-08-20-21-09-06.png)
 
 * **Petal**: dropped by _Hydrangea Bushes_, it's used in _Gen-Lab_ craftings
@@ -57,7 +57,7 @@ _Note: for crafting and recipes, refer to the apposite section. For extended exp
 * **Bush**: regualr bush that won't hurt you. It drops _Bush Leaf_ and generates in every grassy biome
 ![Bush](https://i.ibb.co/WxjdBGd/2020-08-20-21-11-08.png)
 
-* **Hydrangea Bushes**: bushes that won't hurt you. They drop _Bush Leaf_ and _Petal_ and generates in floreal forests and near rivers. They can be crafted in _Gen-Lab_. Hyrangea Bushes come in 5 different colors:
+* **Hydrangea Bushes**: bushes that won't hurt you. They drop _Bush Leaf_ and _Petal_ and generate in floreal forests and near rivers. They can be crafted in _Gen-Lab_. Hyrangea Bushes come in 5 different colors:
 
 Red:
 
@@ -84,17 +84,17 @@ Lilac:
 
 * **Baskets of Flowers**: decorative blocks that come in many different variants (Blue, Green, Light-Blue, Purple, Multicolored, Orange, Magenta, Pink, Red and Yellow)
 
-![New Rose Bushes](https://i.ibb.co/4pDQ5xC/2020-08-20-21-18-57.png)
+![Baskets of Flowers](https://i.ibb.co/4pDQ5xC/2020-08-20-21-18-57.png)
 
 Close-up:
 
-![New Rose Bushes Closeup](https://i.ibb.co/3sF7HvW/2020-08-20-21-20-26.png)
+![Baskets of Flowers Closeup](https://i.ibb.co/3sF7HvW/2020-08-20-21-20-26.png)
 
 * Basket: decorative block used to craft _Baskets of Flowers_
 
 ![basket](https://i.ibb.co/YLX313R/2020-08-20-21-21-21.png)
 
-* **Gene Modifiers**: used in _Gen-Lab_ craftings ! STILL TO FULLY IMPLEMENT !
+* **Gene Modifiers**: used in _Gen-Lab_ craftings, obtained via mixing redstone and _DNA Helix:_
 
 Animal Gene Modifier:
 
@@ -122,7 +122,7 @@ Chicken Gene:
 
 ![Chicken Gene](https://i.ibb.co/LxKmyHt/2020-08-20-21-23-13.png)
 
-* **Mortar and Pestle**: used in a crafting grid to grind _Shiny Shards_ into _Shiny Dust_. It's max durability is of 64 but can accept Unbreaking and Mending
+* **Mortar and Pestle**: used in a crafting grid to grind _Shiny Shards_ into _Shiny Dust_. Its max durability is of 64 but can accept Unbreaking and Mending
 
 ![Mortar and Pestle](https://i.ibb.co/5sYgR7S/2020-08-20-21-23-59.png)
 
@@ -130,7 +130,7 @@ Chicken Gene:
 
 ![Shiny Pebble](https://i.ibb.co/8Kyfp6S/2020-08-29-12-39-28.png)
 
-* **Gene Collector**: used to extract a gene form Sheeps, Bushes, Vines and Chikens. To use it just left click the target, the action won't hurt the mob or destroy blocks.
+* **Gene Collector**: used to extract genes form Sheeps, Bushes, Vines and Chikens. To use it just left click the target, the action won't hurt the mob or destroy the block.
 
 ![Gene Collector](https://i.ibb.co/mF49tpY/2020-08-20-21-27-10.png)
 
@@ -138,7 +138,7 @@ Chicken Gene:
 
 ![Blue Berry Bush](https://i.ibb.co/ry6f4Cr/2020-08-20-21-27-57.png)
 
-* **Cooked Earth Worm**: obtained by cooking a _Earth Worm_ in a furnace/smoker . The cookiing process will remove the nausea effect applied by the raw version
+* **Cooked Earth Worm**: obtained by cooking a _Earth Worm_ in a furnace/smoker. The cooking process will remove the nausea effect applied by the raw version
 ![Cooked Earth Worm](https://i.ibb.co/KrtnD43/2020-08-20-21-28-58.png)
 
 * **Earth Worm**: obtained when hoeing grass/dirt/podzol. It has 1 chance out of 3 to be dropped and if eaten raw it will give a strong but short nausea effect. Can be used to breed _Moles_
