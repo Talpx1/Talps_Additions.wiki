@@ -7,7 +7,7 @@ _For the Gen-Lab crafting recipes visit [this page](https://github.com/Talpx1/Ta
 
 _To have a quick overview of the mod and it's itmes [click here](https://github.com/Talpx1/Talps_Additions/wiki/Overview)._
 
-_If you want to have an explanation about some functionality that the mod offers, visit [this page](https://github.com/Talpx1/Talps_Additions/wiki/Functionality-Explained)._
+_If you want to have an explanation about some functionality that the mod offers, visit [this page](https://github.com/Talpx1/Talps_Additions/wiki/Functionalities-Explained)._
 
 * Basket:
 
