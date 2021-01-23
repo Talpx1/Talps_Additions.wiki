@@ -188,3 +188,7 @@ Chicken Gene:
 
 ![bats eardrum](https://i.ibb.co/0nGCcc5/2020-08-29-12-32-28.png)
 
+* **Dolphin Fin**: when killed dolphins have 1 chance out of 3 to drop this item. It's used to crew _Dolphin' Grace Potions_
+
+![Dolphin Fin](https://i.ibb.co/L6SHpHb/2021-01-23-19-22-42.png)
+
