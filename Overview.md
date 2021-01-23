@@ -192,11 +192,11 @@ Chicken Gene:
 
 ![Dolphin Fin](https://i.ibb.co/L6SHpHb/2021-01-23-19-22-42.png)
 
-* **Strong String**: reinforced strings used for crafting reipes
+* **Strong String**: reinforced strings used for crafting recipes
 
 ![Strong String](https://i.ibb.co/0n8DTXg/2021-01-23-19-23-07.png)
 
-* **Fancy Bowl**: it's just a bowl, but better. Used to craft _Fany Mortar and Pestle_
+* **Fancy Bowl**: it's just a bowl, but better. Used to craft _Fancy Mortar and Pestle_
 
 ![Fancy Bowl](https://i.ibb.co/fqxp2sh/2021-01-23-19-23-30.png)
 
@@ -205,7 +205,7 @@ Chicken Gene:
 ![Bedrock Cutter](https://i.ibb.co/hRW4Lcx/2021-01-23-19-24-15.png)
 
 
-* **Flowery Water Lily**: this lilypad with a flower on top can be found in swamps, flower forests and jungles
+* **Flowery Water Lily**: this lily pad with a flower on top can be found in swamps, flower forests and jungles
 
 ![Flowery Water Lily](https://i.ibb.co/0DHv5MN/2021-01-23-19-25-51.png)
 ![Flowery Water Lily](https://i.ibb.co/GdxtpDr/2021-01-23-19-26-12.png)
@@ -216,7 +216,7 @@ Chicken Gene:
 ![Frozen Vines](https://i.ibb.co/5vLnTXv/2021-01-23-19-28-32.png)
 ![Frozen Vines](https://i.ibb.co/HdHpxTR/2021-01-23-19-29-22.png)
 
-* **Yeti**: a new mob that spawns in icy biomes. It's passive until you attack it, but better dont have a beef with him, he's petty strong
+* **Yeti**: a new mob that spawns in icy biomes. It's passive until you attack it, but better don't have a beef with him, he's petty strong
 
 ![Yeti](https://i.ibb.co/dGdQxkH/2021-01-23-19-34-23.png)
 
@@ -224,3 +224,12 @@ Chicken Gene:
 * **???**: ????
 
 ![???](https://i.ibb.co/2vxWSMZ/2021-01-23-19-35-19.png)
+
+* **Coconuts**: small groups of coconuts spawns pretty frequently in beach biomes, they can be harvested and broke into _Coconut Pieces_ that can be eaten
+
+![Coconuts](https://i.ibb.co/FgYM5Bp/2021-01-23-19-36-16.png)
+![Coconuts](https://i.ibb.co/BnJB0fN/2021-01-23-19-37-45.png)
+
+* **Coconut Pieces**: obtained breaking _coconuts_, they are can be eaten
+
+![Coconut Pieces](https://i.ibb.co/NZk82Zy/2021-01-23-19-38-05.png)
