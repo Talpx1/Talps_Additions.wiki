@@ -188,7 +188,18 @@ Chicken Gene:
 
 ![bats eardrum](https://i.ibb.co/0nGCcc5/2020-08-29-12-32-28.png)
 
-* **Dolphin Fin**: when killed dolphins have 1 chance out of 3 to drop this item. It's used to crew _Dolphin' Grace Potions_
+* **Dolphin Fin**: when killed dolphins have 1 chance out of 3 (configurable) to drop this item. It's used to crew _Dolphin' Grace Potions_
 
 ![Dolphin Fin](https://i.ibb.co/L6SHpHb/2021-01-23-19-22-42.png)
 
+* **Strong String**: reinforced strings used for crafting reipes
+
+![Strong String](https://i.ibb.co/0n8DTXg/2021-01-23-19-23-07.png)
+
+* **Fancy Bowl**: it's just a bowl, but better. Used to craft _Fany MOrtar and Pestle_
+
+![Fancy Bowl](https://i.ibb.co/fqxp2sh/2021-01-23-19-23-30.png)
+
+* **Bedrock Cutter**: an end-game powerful tool used to cut bedrock. To use it just sneak and right click a bedrock block. Have fun on top of the nether!
+
+![Bedrock Cutter](https://i.ibb.co/hRW4Lcx/2021-01-23-19-24-15.png)
