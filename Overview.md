@@ -2,11 +2,11 @@
 
 Talp's Additions is a mod about expanding vanilla and give the game a brand new feel!
 The plan is to give you the opportunity to expand your gameplay in every direction, from building and decoring, all the way to farming resources.
-The mod also aims to add some little details, just to make your sorroundings more interesting and colorful: you'll find new flowers, new mobs and a lot of other small additions that will help the gameplay to feel a lot more alive.
+The mod also aims to add some little details, just to make your surroundings more interesting and colorful: you'll find new flowers, new mobs and a lot of other small additions that will help the gameplay to feel a lot more alive.
 
 With that said, I'll explain you the basics of the mod, briefly talking about every feature, just to give you a general overview, so you can start your journey yourself:
 
-_Note: for crafting and recipes, refer to the apposite section. For extended explanation on some functionality visit the Functionality Explained section_. ([Regular Craftings](https://github.com/Talpx1/Talps_Additions/wiki/Regular-Craftings), [Gen-Lab Craftings](https://github.com/Talpx1/Talps_Additions/wiki/Gen-Lab-Craftings), [Functionalities Explained](https://github.com/Talpx1/Talps_Additions/wiki/Functionalities-Explained))
+_Note: for crafting and recipes, refer to the apposite section. For extended explanation on some functionalities visit the Functionality Explained section_. ([Regular Craftings](https://github.com/Talpx1/Talps_Additions/wiki/Regular-Craftings), [Gen-Lab Craftings](https://github.com/Talpx1/Talps_Additions/wiki/Gen-Lab-Craftings), [Functionalities Explained](https://github.com/Talpx1/Talps_Additions/wiki/Functionalities-Explained))
 
 * **Mole's Nose**: dropped by moles, is used to craft _Mysterious Sensory Organ_
 
@@ -16,11 +16,11 @@ _Note: for crafting and recipes, refer to the apposite section. For extended exp
 
 ![Shiny Shard Ore](https://i.ibb.co/kSkJzHk/shiny-shard-ore.png)
 
-* **Shiny Shard Block**: decorative block made using _Shiny Shards_ 
+* **Shiny Shard Block**: decorative block made using _Shiny Shards_, it's also used to create the _Re-Enchanter setup_
 
 ![Shiny Shard Block](https://i.ibb.co/k4g1vtj/2020-08-20-18-13-52.png)
 
-* **Shiny Shard**: new material obtained smelting _Shiny Shard Ore_. Can be grinded with a _Mortar and Pestle_ to obtain  _Shiny Shard Dust_ 
+* **Shiny Shard**: new material obtained smelting _Shiny Shard Ore_. Can be grinded with a _Mortar and Pestle_ to obtain _Shiny Shard Dust_ and it's used in crafting recipes
 
 ![Shiny Shard](https://i.ibb.co/T4MGyPm/2020-08-20-20-30-22.png)
 
@@ -32,15 +32,15 @@ _Note: for crafting and recipes, refer to the apposite section. For extended exp
 
 ![Mole Hide](https://i.ibb.co/RgPPSyd/2020-08-20-20-30-58.png)
 
-* **Heap of Dirt**: generates in grassy areas, in small groups or by itself and can not be harvasted. Pour water on it to make the mole inside exit
+* **Heap of Dirt**: generates in grassy areas, in small groups or by itself and can not be harvested. Pour water on it to make the mole inside exit
 
 ![Heap of Dirt](https://i.ibb.co/z2jY6GD/2020-08-20-20-32-51.png)
 
-* **Floreal Vines**: identical to regular vines, but with flower on top. Their color changes in base of the biome thay're placed in. Those vines generates in jungle, swamp and floreal forest biomes. They are crafted in _Gen-Lab_
+* **Floreal Vines**: identical to regular vines, but with flower on top. Their color changes in based on the biome they're placed in. Those vines generate in jungle, swamp and floreal forest biomes. They are crafted in _Gen-Lab_
 
 ![Floreal Vines](https://i.ibb.co/xjFFrkH/2020-08-20-20-35-18.png)
 
-* **Gen-Lab**: tile entity used to create _Resource Animals_ and some other items of the mod. It needs power, using 50 RF/t when powered and having a maximum capacity of 50k RF. it changes its aspect depending if it's processing or not. Check out the _Gen-Lab Crafting_ section for info on the recipes
+* **Gen-Lab**: tile entity used to create _Resource Animals_ and some other items of the mod. It needs power in order to process. It changes its aspect depending on if it's processing or not. Check out the _Gen-Lab Crafting_ section for info on the recipes
 
 ![Gen-Lab](https://i.ibb.co/hcL7cGq/genlab.png)
 
@@ -126,11 +126,11 @@ Chicken Gene:
 
 ![Mortar and Pestle](https://i.ibb.co/5sYgR7S/2020-08-20-21-23-59.png)
 
-* **Shiny Pebble**: those tiny rocks can be found in caves in small groups. When broken they drop a random item left by a miner. They can't be harvasted or crafted.
+* **Shiny Pebble**: those tiny rocks can be found in caves in small groups. When broken they drop a random item left by a miner. They can't be harvested or crafted.
 
 ![Shiny Pebble](https://i.ibb.co/8Kyfp6S/2020-08-29-12-39-28.png)
 
-* **Gene Collector**: used to extract genes form Sheeps, Bushes, Vines and Chikens. To use it just left click the target, the action won't hurt the mob or destroy the block.
+* **Gene Collector**: used to extract genes form Sheep, Bushes, Vines and Chickens. To use it just left click the target, the action won't hurt the mob or destroy the block.
 
 ![Gene Collector](https://i.ibb.co/mF49tpY/2020-08-20-21-27-10.png)
 
@@ -138,21 +138,21 @@ Chicken Gene:
 
 ![Blue Berry Bush](https://i.ibb.co/ry6f4Cr/2020-08-20-21-27-57.png)
 
-* **Cooked Earth Worm**: obtained by cooking a _Earth Worm_ in a furnace/smoker. The cooking process will remove the nausea effect applied by the raw version
+* **Cooked Earth Worm**: obtained by cooking an _Earth Worm_ in a furnace/smoker. The cooking process will remove the nausea effect applied by the raw version
 ![Cooked Earth Worm](https://i.ibb.co/KrtnD43/2020-08-20-21-28-58.png)
 
 * **Earth Worm**: obtained when hoeing grass/dirt/podzol. It has 1 chance out of 3 to be dropped and if eaten raw it will give a strong but short nausea effect. Can be used to breed _Moles_
 
 ![Earth Worm](https://i.ibb.co/ncPmQwy/2020-08-20-21-30-02.png)
 
-* **Resouce Sheeps**: their spawn-egg can be crafted in _Gen-Lab_. When sheared they drop the material "thay are made of"
-![Resouce Sheeps](https://i.ibb.co/WpMzPkZ/2020-08-19-13-02-15.png)
+* **Resource Sheep**: their spawn-egg can be crafted in _Gen-Lab_. When sheared they drop the material "they are made of"
+![Resource Sheep](https://i.ibb.co/WpMzPkZ/2020-08-19-13-02-15.png)
 
-* **Resouce Chickens**: their spawn-egg can be crafted in _Gen-Lab_. Instead of lay eggs they drop the material "thay are made of"
+* **Resource Chickens**: their spawn-egg can be crafted in _Gen-Lab_. Instead of lay eggs they drop the material "they are made of"
 
-![Resouce Chickens](https://i.ibb.co/wy4QYBC/2020-08-19-13-04-11.png)
+![Resource Chickens](https://i.ibb.co/wy4QYBC/2020-08-19-13-04-11.png)
 
-* **Moles**: they can be found hiding in _Heap of Dirt_ or in caves/dark spots. They drop _Mole Hide_ and _Mole's Nose_ and can be breed with _Earth Worms_
+* **Moles**: they can be found hiding in _Heap of Dirt_ or in caves/dark spots. They drop _Mole Hide_ and _Mole's Nose_ and can be bred with _Earth Worms_
 
 ![Moles](https://i.ibb.co/BTTvdJS/2020-08-19-12-38-20.png)
 
@@ -160,23 +160,23 @@ Chicken Gene:
 
 ![Cauldron with Acid](https://i.ibb.co/xF57V8N/2020-08-29-12-33-36.png)
 
-* **Acid**: right clicking a cauldron while sneaking when holding one of those to obtain a _Cauldron with Acid._ Don't taste really good, you don't want to drink it. To craft _Acid_ just sneak on top of a cauldron while you have redstone, fergmented spider eyes and potion of poison in your inventory
+* **Acid**: right clicking a cauldron while sneaking when holding one of those to obtain a _Cauldron with Acid._ Don't taste fantastic, you don't want to drink it. To craft _Acid_ just sneak on top of a cauldron while you have redstone, fermented spider eyes and potion of poison in your inventory
 
 ![acid](https://i.ibb.co/1XX6PqM/2020-08-29-12-33-58.png)
 
-* **Vegetal DNA Helix**: obtained via trowhing vines, grass or leaves in a _Cauldron Filled with Acid._ Can be used to craft _Vegetal Gene Modifier_
+* **Vegetal DNA Helix**: obtained via trowing vines, grass or leaves in a _Cauldron Filled with Acid._ Can be used to craft _Vegetal Gene Modifier_
 
 ![vegetal dna helix](https://i.ibb.co/HdMhVq6/2020-08-20-21-22-12.png)
 
-* **Animal DNA Helix**: obtained via trowhing meat (mutton, chicken, beef) in a _Cauldron Filled with Acid._ Can be used to craft _Animal Gene Modifier_
+* **Animal DNA Helix**: obtained via trowing meat (mutton, chicken, beef) in a _Cauldron Filled with Acid._ Can be used to craft _Animal Gene Modifier_
 
-![animaldna helix](https://i.ibb.co/zHKqxs5/2020-08-20-21-22-38.png)
+![animal dna helix](https://i.ibb.co/zHKqxs5/2020-08-20-21-22-38.png)
 
-* **Potion of Senses**: brew with _Mysterious Sensory Organ_ and Awkward Potion. It's used to find _Shiny Shard Ore_ in a brand new way
+* **Potion of Senses**: brew with _Mysterious Sensory Organ_ and Awkward Potion. It's used to find _Shiny Shard Ore_ in a brand-new way
 
 ![Senses](https://i.ibb.co/ChsyH2G/2020-08-29-12-35-58.png)
 
-* **Potion of Luck**: you can now , finally, brew _Potions of Luck_ with _Shiny Shard Dust_ and Awkward Potion. This version of the potion in quite powerful
+* **Potion of Luck**: now you can, finally, brew _Potions of Luck_ with _Shiny Shard Dust_ and Awkward Potion. This version of the potion in quite powerful
 
 ![luck](https://i.ibb.co/RQqdZYk/2020-08-29-12-36-49.png)
 
@@ -184,6 +184,7 @@ Chicken Gene:
 
 ![sensory organ](https://i.ibb.co/f2pK7Cd/2020-08-29-12-32-06.png)
 
-* **Bat's Eardrum**: finally even bats are useul! They now have 1 chance out of 6 to drop this new item used in potion brewing.
+* **Bat's Eardrum**: finally even bats are useful! They now have 1 chance out of 6 (configurable) to drop this new item used in potion brewing.
 
 ![bats eardrum](https://i.ibb.co/0nGCcc5/2020-08-29-12-32-28.png)
+
