@@ -215,3 +215,12 @@ Chicken Gene:
 
 ![Frozen Vines](https://i.ibb.co/5vLnTXv/2021-01-23-19-28-32.png)
 ![Frozen Vines](https://i.ibb.co/HdHpxTR/2021-01-23-19-29-22.png)
+
+* **Yeti**: a new mob that spawns in icy biomes. It's passive until you attack it, but better dont have a beef with him, he's petty strong
+
+![Yeti](https://i.ibb.co/dGdQxkH/2021-01-23-19-34-23.png)
+
+
+* **???**: ????
+
+![???](https://i.ibb.co/2vxWSMZ/2021-01-23-19-35-19.png)
