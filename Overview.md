@@ -196,10 +196,22 @@ Chicken Gene:
 
 ![Strong String](https://i.ibb.co/0n8DTXg/2021-01-23-19-23-07.png)
 
-* **Fancy Bowl**: it's just a bowl, but better. Used to craft _Fany MOrtar and Pestle_
+* **Fancy Bowl**: it's just a bowl, but better. Used to craft _Fany Mortar and Pestle_
 
 ![Fancy Bowl](https://i.ibb.co/fqxp2sh/2021-01-23-19-23-30.png)
 
-* **Bedrock Cutter**: an end-game powerful tool used to cut bedrock. To use it just sneak and right click a bedrock block. Have fun on top of the nether!
+* **Bedrock Cutter**: an end-game powerful tool used to cut bedrock. To use it just sneak and right click a bedrock block, keep in mind it can break one block only. Have fun on top of the nether!
 
 ![Bedrock Cutter](https://i.ibb.co/hRW4Lcx/2021-01-23-19-24-15.png)
+
+
+* **Flowery Water Lily**: this lilypad with a flower on top can be found in swamps, flower forests and jungles
+
+![Flowery Water Lily](https://i.ibb.co/0DHv5MN/2021-01-23-19-25-51.png)
+![Flowery Water Lily](https://i.ibb.co/GdxtpDr/2021-01-23-19-26-12.png)
+
+
+* **Frozen Vines**: those vines spawns in icy biomes and can be collected with shears. If placed on top of water, they turn it into blue ice!
+
+![Frozen Vines](https://i.ibb.co/5vLnTXv/2021-01-23-19-28-32.png)
+![Frozen Vines](https://i.ibb.co/HdHpxTR/2021-01-23-19-29-22.png)
