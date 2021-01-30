@@ -266,4 +266,6 @@ Level 1 allows for 2 extra dust per shard (3 total) while Level 2 will provide 4
 
 ![Re-Enchanter](https://i.ibb.co/x5B5sJr/img-reenchanter.png)
 
- 
+* **Dolphin's Grace Potion**: finally you can brew dolphin's grace potions using a _Dolphin Fin_ (obtaining a level 2 potion!).
+
+![Dolphin's Grace Potion](https://i.ibb.co/2Ndggzv/2021-01-30-19-40-49.png)
