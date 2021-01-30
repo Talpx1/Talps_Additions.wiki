@@ -233,3 +233,8 @@ Chicken Gene:
 * **Coconut Pieces**: obtained breaking _coconuts_, they are can be eaten
 
 ![Coconut Pieces](https://i.ibb.co/NZk82Zy/2021-01-23-19-38-05.png)
+
+* **Walking Fungus**: this cute little dude can be found in really small groups when wandering around dark forests or mushroom biomes. _(more purposes in future releases)_
+
+![Walking Fungus](https://i.ibb.co/3kqFcBF/walking-fungus.png)
+![Walking Fungus](https://i.ibb.co/WxfbRsn/2021-01-30-18-54-01.png)
