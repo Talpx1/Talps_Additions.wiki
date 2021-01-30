@@ -259,4 +259,5 @@ Robust Fishing Rod: it has a (configurable) durability of 1000 uses and let's ju
 Level 1 allows for 2 extra dust per shard (3 total) while Level 2 will provide 4 extra (5 total).
 
 ![Fine Grinding](https://i.ibb.co/Mpvzpj3/2021-01-30-19-24-28.png)
+![Fine Grinding](https://i.ibb.co/Mpvzpj3/2021-01-30-19-24-28.png)
  
