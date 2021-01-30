@@ -261,4 +261,9 @@ Level 1 allows for 2 extra dust per shard (3 total) while Level 2 will provide 4
 ![Fine Grinding](https://i.ibb.co/Mpvzpj3/2021-01-30-19-24-28.png)
 ![Fine Grinding](https://i.ibb.co/VSGK9y5/2021-01-30-19-27-28.png)
 ![Fine Grinding](https://i.ibb.co/frZJZ7B/2021-01-30-19-27-22.png)
+
+* **Re-Enchanter**: unlucky with the enchanting table? That's not a problem, get better enchants with the re-enchanter! _Take a look at Functionalities Explained for further info_
+
+![Re-Enchanter](https://i.ibb.co/x5B5sJr/img-reenchanter.png)
+
  
