@@ -234,7 +234,29 @@ Chicken Gene:
 
 ![Coconut Pieces](https://i.ibb.co/NZk82Zy/2021-01-23-19-38-05.png)
 
-* **Walking Fungus**: this cute little dude can be found in really small groups when wandering around dark forests or mushroom biomes. _(more purposes in future releases)_
+* **Walking Fungus**: this cute little dude can be found in really small groups when wandering around dark forests or mushroom biomes. They are tempted by brown/red mushrooms and bone meal, that's also used to breed them. They prefer to stay away from bees  _(more purposes in future releases)_. 
 
 ![Walking Fungus](https://i.ibb.co/3kqFcBF/walking-fungus.png)
 ![Walking Fungus](https://i.ibb.co/WxfbRsn/2021-01-30-18-54-01.png)
+
+* **Fancy Stick**: no more toothpick! Used in crafting recipes 
+
+![Fancy Stick](https://i.ibb.co/1fXBmkt/2021-01-30-18-50-54.png)
+
+* **Better Fishing Rods**: Tired of cheap wooden rods that breaks after few uses? Well, that's a problem of the past! 
+
+Reinforced Fishing Rod: it has a (configurable) durability of 300 uses and it's just better than the default rod. Also the enchantability is a bit higher
+![Reinforced Rod](https://i.ibb.co/vzvK14S/2021-01-30-18-51-17.png)
+
+Robust Fishing Rod: it has a (configurable) durability of 1000 uses and let's just admit it... that's a pretty cool flex. The enchantability is even higher.
+![Robust Fishing Rod](https://i.ibb.co/dtSH1Kp/2021-01-30-18-51-54.png)
+
+* **Fancy Mortar and Pestle**: trust me, it's worth the grind! It's can be enchanted just like the normal _mortar and pestle_ but this one also accept _Fine Grinding_ that allows for mor dust per shard grinded, plus is way more durable.
+
+![Fancy Mortar and Pestle](https://i.ibb.co/pxzQLVv/2021-01-30-18-52-22.png)
+
+* **Fine Grinding Enchantment**: this one can be applied only to the _Fancy Mortar and Pestle._ Fine Grinding has 2 levels:
+Level 1 allows for 2 extra dust per shard (3 total) while Level 2 will provide 4 extra (5 total).
+
+![Fine Grinding](https://i.ibb.co/Mpvzpj3/2021-01-30-19-24-28.png)
+ 
