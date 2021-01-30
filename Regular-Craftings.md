@@ -54,6 +54,10 @@ Red:
 
 ![red basket recipe](https://i.ibb.co/9GPvqQ1/2020-08-21-14-41-42.png)
 
+Purple:
+
+![purple basket recipe](https://i.ibb.co/0hFqWD4/2021-01-30-19-54-33.png)
+
 * Gen-Lab:
 
 ![gen-lab](https://i.ibb.co/4gzh21v/2020-08-21-14-34-42.png)
@@ -69,6 +73,7 @@ Red:
 * Shiny Shard Dust (shapeless):
 
 ![Shiny Shard Dust](https://i.ibb.co/kHnY2kZ/2020-08-21-14-37-30.png)
+![Shiny Shard Dust](https://i.ibb.co/VSGK9y5/2021-01-30-19-27-28.png)
 
 * Cooked Earth Worm:
 
@@ -122,7 +127,37 @@ Red:
 
 ![Mysterious Sensory Organ](https://i.ibb.co/zRHKNtj/2020-08-29-13-35-48.png)
 
+* Fancy Stick:
 
+![Fancy Stick](https://i.ibb.co/JsHXhw4/2021-01-30-19-54-50.png)
+
+* Strong String:
+
+![Strong String](https://i.ibb.co/S39NPFq/2021-01-30-19-55-06.png)
+
+* Fancy Bowl:
+
+![Fancy Bowl](https://i.ibb.co/3NpPMWX/2021-01-30-19-55-10.png)
+
+* Bedrock Cutter:
+
+![Bedrock Cutter](https://i.ibb.co/hCsB8Y5/2021-01-30-19-55-14.png)
+
+* Reinforced Fishing Rod:
+
+![Reinforced Fishing Rod](https://i.ibb.co/MCq6Y1S/2021-01-30-19-55-17.png)
+
+* Robust Fishing Rod:
+
+![Robust Fishing Rod](https://i.ibb.co/Cs4nLSt/2021-01-30-19-55-19.png)
+
+* Fancy Mortar and Pestle:
+
+![Fancy Mortar and Pestle](https://i.ibb.co/2MPvpnv/2021-01-30-19-55-22.png)
+
+* Coconut Pieces:
+
+![Coconut Pieces](https://i.ibb.co/Bt5qXXK/2021-01-30-19-55-32.png)
 
 
 
